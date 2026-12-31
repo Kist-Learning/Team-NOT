@@ -36,7 +36,8 @@ int main()
 	for(i=0;i<x;i++)
 	{
 		printf("\n %d",m[i]);		
-	}	
+	}
+	
 }
 
 
